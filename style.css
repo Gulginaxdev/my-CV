@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.cv-container{
+    width:700px;
+    background:#fff;
+    display:flex;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* LEFT SIDE */
+.left{
+    width:200px;
+    background: linear-gradient(to right, #555555, #000000);
+    color:white;
+    padding:10px; 
+    border-radius: 130px 130px 0 0;
+    /* text-align:center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; */
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    overflow:hidden;
+    /* margin:0 auto 20px; */
+    border:5px solid #444;
+}
+
+.profile-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.section{
+    margin-top:30px;
+    text-align:left;
+}
+
+.section h3{
+      background: #111;          /* qora lenta */
+    color: white; 
+    margin-bottom:10px;
+    border-bottom:2px solid #555;
+    padding-bottom:5px;
+    padding-left: 5px;
+    border-radius: 5px;
+}
+
+.section ul{
+    list-style:none;
+}
+
+.section ul li{
+    margin-bottom:8px;
+    font-size:14px;
+}
+
+/* RIGHT SIDE */
+.right{
+    width:65%;
+    padding:40px;
+}
+
+.right h1{
+    font-size:32px;
+}
+
+.right h2{
+    font-weight:400;
+    color:#666;
+    margin-bottom:30px;
+}
+
+.block{
+    margin-bottom:30px;
+}
+
+.block h3{
+    background:#111;
+    color:white;
+    padding:8px 12px;
+    margin-bottom:15px;
+    border-radius: 16px 0  0 16px;
+}
+
+.block p, .block li{
+    font-size:14px;
+    color:#444;
+    margin-bottom:8px;
+}
+
+.timeline{
+    border-left:2px solid #ccc;
+    padding-left:15px;
+}
